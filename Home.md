@@ -44,9 +44,6 @@ Cancel everything and paste and copy the following text in the page writing your
     # NO - Use the system generated From: address
     FromLineOverride=YES
 
- 
-
-//////////
 
 Give the right permission of your mouse, and so you have to find its event number
 
@@ -54,28 +51,20 @@ Give the right permission of your mouse, and so you have to find its event numbe
 
 
 I: Bus=0000 Vendor=0000 Product=0000 Version=0000
-
 N: Name="tps65217_pwr_but"
-
 P: Phys=
-
 S: Sysfs=/devices/ocp.3/44e0b000.i2c/i2c-0/0-0024/input/input0
-
 U: Uniq=
-
 H: Handlers=kbd event0
-
 B: PROP=0
-
 B: EV=3
-
 B: KEY=100000 0 0 0
 
 
+And give the read and write permission to yours mouse event.
+"N" is the number of yours mouse event:
 
-And give the read and write permission to yours mouse event with
-
-    ~ sudo chmod go+rw /dev/input/eventN            ##"N" is the number of yours mouse event
+    ~ sudo chmod go+rw /dev/input/eventN            
 
 Now you can check this cofiguration and this component
 You have to install the developer package about machinekit

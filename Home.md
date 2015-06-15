@@ -1,13 +1,13 @@
-download this config and put this file in this pattern /home/machinekit/linuxcnc/configs/
+Download this config and put this file in this pattern /home/machinekit/linuxcnc/configs/
 if you don't have this pattern:
 
-~ mkdir -p /home/machinekit/linuxcnc/configs/
+(~ mkdir -p /home/machinekit/linuxcnc/configs/
 
 ~ cd /home/machinekit/linuxcnc/configs/
 
 ~ git clone https://github.com/alessandrotorre/configs.git
 
-~ chmod sudo +x run.py
+~ chmod sudo +x run.py)
 
 if you want to add the user email notification you have to add the packege relative to the email smtp
 

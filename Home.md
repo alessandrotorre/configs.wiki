@@ -25,28 +25,37 @@ Cancel everything and paste and copy the following text in the page writing your
  # Config file for sSMTP sendmail
  #
  # The person who gets all mail for userids < 1000
+
  # Make this empty to disable rewriting.
  root=user@gmail.com
 
  # The place where the mail goes. The actual machine name is required no
+
  # MX records are consulted. Commonly mailhosts are named mail.domain.com
  mailhub=smtp.gmail.com:587
  AuthUser=user@gmail.com
  AuthPass=yourpassword
+
  # UseTLS=YES
+
  UseSTARTTLS=YES
 
 
  # Where will the mail seem to come from?
+
  #rewriteDomain=
 
  # The full hostname
  hostname=beaglebone.localdomain
 
  # Are users allowed to set their own From: address?
+
  # YES - Allow the user to specify their own From: address
+
  # NO - Use the system generated From: address
+
  FromLineOverride=YES
+
  ##########END COPY
 
 //////////
@@ -57,13 +66,21 @@ Give the right permission of your mouse, and so you have to find its event numbe
 
 
 I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+
 N: Name="tps65217_pwr_but"
+
 P: Phys=
+
 S: Sysfs=/devices/ocp.3/44e0b000.i2c/i2c-0/0-0024/input/input0
+
 U: Uniq=
+
 H: Handlers=kbd event0
+
 B: PROP=0
+
 B: EV=3
+
 B: KEY=100000 0 0 0
 
 

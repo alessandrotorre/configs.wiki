@@ -1,5 +1,5 @@
-Download this config and put this file in this pattern /home/machinekit/linuxcnc/configs/
-if you don't have this pattern:
+Download and put the ARM.BeagleBone-mouse config ( source: [ARM.BeagleBone-mouse](https://github.com/alessandrotorre/configs)) in this pattern /home/machinekit/linuxcnc/configs/.
+If you don't have this pattern create it:
 
     ~ mkdir -p /home/machinekit/linuxcnc/configs/
 

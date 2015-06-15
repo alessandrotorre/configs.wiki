@@ -86,6 +86,6 @@ If you want a graph about your hal config, you can create a ".dot" file from the
 
     ~ ./net2dot2.py CRAMPS-mouse.hal >CRAMPS-mouse.dot
 
-and a flow chart png typing:
+and a flow chart png, typing:
 
     ~ ./net2dot2.py CRAMPS-mouse.hal | dot -Tpng > CRAMPS-mouse.png

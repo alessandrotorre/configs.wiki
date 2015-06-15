@@ -9,7 +9,7 @@ If you don't have this pattern create it:
 
     ~ chmod sudo +x run.py)
 
-if you want to add the user email notification you have to add the packege relative to the email smtp
+if you want to add the "user alert email" in the e_check component, you have to add the packege relative to the email smtp:
 
     ~ sudo apt-get install mailutils
 

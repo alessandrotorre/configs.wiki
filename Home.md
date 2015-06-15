@@ -3,20 +3,20 @@ if you don't have this pattern:
 
     ~ mkdir -p /home/machinekit/linuxcnc/configs/
 
-~ cd /home/machinekit/linuxcnc/configs/
+    ~ cd /home/machinekit/linuxcnc/configs/
 
-~ git clone https://github.com/alessandrotorre/configs.git
+    ~ git clone https://github.com/alessandrotorre/configs.git
 
-~ chmod sudo +x run.py)
+    ~ chmod sudo +x run.py)
 
 if you want to add the user email notification you have to add the packege relative to the email smtp
 
-~ sudo apt-get install mailutils
+    ~ sudo apt-get install mailutils
 
 Install and configure sstmp
 
-~ sudo apt-get install ssmtp
-~ sudo nano /etc/ssmtp/ssmtp.conf
+    ~ sudo apt-get install ssmtp
+    ~ sudo nano /etc/ssmtp/ssmtp.conf
 
 Cancel everything and paste and copy the following text in the page writing your email and password and hostname :
 ///////////////////////
@@ -62,7 +62,7 @@ Cancel everything and paste and copy the following text in the page writing your
 
 Give the right permission of your mouse, and so you have to find its event number
 
-~ cat /proc/bus/input/devices
+    ~ cat /proc/bus/input/devices
 
 
 I: Bus=0000 Vendor=0000 Product=0000 Version=0000
@@ -87,12 +87,12 @@ B: KEY=100000 0 0 0
 
 And give the read and write permission to yours mouse event with
 
-~ sudo chmod go+rw /dev/input/eventN            ##"N" is the number of yours mouse event
+    ~ sudo chmod go+rw /dev/input/eventN            ##"N" is the number of yours mouse event
 
 Now you can check this cofiguration and this component
 You have to install the developer package about machinekit
 
-sudo apt-get install machinekit-dev
+    ~ sudo apt-get install machinekit-dev
 
 from the pattern /home/machinekit/linuxcnc/configs/ARM.BeagleBone-mouse/
 Open the e_check.comp and enter your email in line 163:
@@ -100,15 +100,15 @@ Open the e_check.comp and enter your email in line 163:
 system("cat pause.txt | mail -s \" Pause for filament\" user@email.com");
 
 Compile and install the component
-~ sudo comp --compile e_check.comp
-~ sudo comp --install e_check.comp
+    ~ sudo comp --compile e_check.comp
+    ~ sudo comp --install e_check.comp
 
 Now you can try my wizard config with the e_check component
 
 If you want a graph about your hal config, you can create a ".dot" file from the hal file typing:
 
-~ ./net2dot2.py CRAMPS-mouse.hal >CRAMPS-mouse.dot
+    ~ ./net2dot2.py CRAMPS-mouse.hal >CRAMPS-mouse.dot
 
 and a flow chart png typing:
 
-~ ./net2dot2.py CRAMPS-mouse.hal | dot -Tpng > CRAMPS-mouse.png
+    ~ ./net2dot2.py CRAMPS-mouse.hal | dot -Tpng > CRAMPS-mouse.png

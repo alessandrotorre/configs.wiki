@@ -1,7 +1,7 @@
 Download this config and put this file in this pattern /home/machinekit/linuxcnc/configs/
 if you don't have this pattern:
 
-(~ mkdir -p /home/machinekit/linuxcnc/configs/
+    ~ mkdir -p /home/machinekit/linuxcnc/configs/
 
 ~ cd /home/machinekit/linuxcnc/configs/
 

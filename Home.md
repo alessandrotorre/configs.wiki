@@ -7,7 +7,7 @@ If you don't have this pattern create it:
 
     ~ git clone https://github.com/alessandrotorre/configs.git
 
-    ~ chmod sudo +x run.py)
+    ~ chmod sudo +x run.py
 
 if you want to add the "user alert email" in the e_check component, you have to add the packege relative to the email smtp:
 

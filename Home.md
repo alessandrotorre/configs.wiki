@@ -89,3 +89,5 @@ If you want a graph about your hal config, you can create a ".dot" file from the
 and a flow chart png, typing:
 
     ~ ./net2dot2.py CRAMPS-mouse.hal | dot -Tpng > CRAMPS-mouse.png
+
+Now you have only to design a mouse_wheel case adapter to put the filament in contact with the mouse wheel and measure and set in the ini file the encoder scale, the maximum following error ERR_MAX and the sinchronization distance. 

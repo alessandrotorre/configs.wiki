@@ -66,8 +66,7 @@ And give the read and write permission to yours mouse event.
 
     ~ sudo chmod go+rw /dev/input/eventN            
 
-Now you can check this cofiguration and this component
-You have to install the developer package about machinekit
+Install the developer package about machinekit
 
     ~ sudo apt-get install machinekit-dev
 
@@ -80,7 +79,7 @@ Compile and install the component
     ~ sudo comp --compile e_check.comp
     ~ sudo comp --install e_check.comp
 
-Now you can try my wizard config with the e_check component
+Now you can try this wizard config with the e_check component
 
 If you want a graph about your hal config, you can create a ".dot" file from the hal file typing:
 
@@ -90,4 +89,4 @@ and a flow chart png, typing:
 
     ~ ./net2dot2.py CRAMPS-mouse.hal | dot -Tpng > CRAMPS-mouse.png
 
-Now you have only to design a mouse_wheel case adapter to put the filament in contact with the mouse wheel and measure and set in the ini file the encoder scale, the maximum following error ERR_MAX and the sinchronization distance. 
+Remains to design a mouse_wheel case adapter to put the filament in contact with the mouse wheel and set the encoder scale, the maximum following error ERR_MAX and the sinchronization distance in the ini file.

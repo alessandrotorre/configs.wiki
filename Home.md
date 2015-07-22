@@ -96,3 +96,24 @@ and a flow chart png, typing:
     ~ ./net2dot2.py CRAMPS-mouse.hal | dot -Tpng > CRAMPS-mouse.png
 
 Remains to design a mouse_wheel case adapter to put the filament in contact with the mouse wheel and set the encoder scale, the maximum following error ERR_MAX and the sinchronization distance in the ini file.
+
+
+If you want to test the single component you can type:
+
+    ~ machinekit@beaglebone:/$ halrun
+    ~ msgd:0 stopped
+    ~ rtapi:0 stopped
+    ~ halcmd: loadusr /home/machinekit/linuxcnc/configs/ARM.BeagleBone.CRAMPS-mouse/e_alert
+    ~ halcmd: show pin
+    ~ Component Pins:
+    ~   Comp   Inst Type  Dir         Value  Name                             Epsilon         Flags
+    ~     74        float IN              0  e_alert.cmd_a                    0.000010        0
+    ~     74        float IN              0  e_alert.cmd_x                    0.000010        0
+    ~     74        float IN              0  e_alert.cmd_y                    0.000010        0
+    ~     74        float IN              0  e_alert.cmd_z                    0.000010        0
+    ~     74        s32   IN              0  e_alert.program_line                             0
+    ~     74        float IN              0  e_alert.steps_failed             0.000010        0
+    ~     74        bit   I/O         FALSE  e_alert.write_send                               0
+
+
+

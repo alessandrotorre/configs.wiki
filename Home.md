@@ -45,10 +45,11 @@ Cancel everything and paste and copy the following text in the page writing your
     FromLineOverride=YES
 
 In e_alert component change the following lines with your preferred email
- ~71	              fromaddr = "WRITE YOUR EMAIL"
- ~72                  toaddr = "WRITE YOUR EMAIL"
 
- ~96                  server.login(fromaddr, "WRITE YOUR PASSWORD")
+    ~71	              fromaddr = "WRITE YOUR EMAIL"
+    ~72                  toaddr = "WRITE YOUR EMAIL"
+
+    ~96                  server.login(fromaddr, "WRITE YOUR PASSWORD")
 
 Give the right permission of your mouse, and so you have to find its event number
 

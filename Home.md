@@ -114,6 +114,7 @@ If you want to test the single component you can type:
     ~     74        s32   IN              0  e_alert.program_line                             0
     ~     74        float IN              0  e_alert.steps_failed             0.000010        0
     ~     74        bit   I/O         FALSE  e_alert.write_send                               0
-
+    ~ halcmd: setp e_alert.write_send 1
+    ~ halcmd: Pause by e_check in x=  0.0  y=  0.0  z=  0.0  a=  0.0  program.line =  0  steps.failed =  0.0
 
 
